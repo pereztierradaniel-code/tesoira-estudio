@@ -2,7 +2,7 @@
 
 [English](#en) | [Español](#es) | [Live demo](https://tesoira-web.netlify.app)
 
-![Tesoira on desktop](docs/desktop.png)
+![Tour of the Tesoira website, from the neon sign to a demo booking](docs/recorrido.webp)
 
 <a id="en"></a>
 
