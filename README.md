@@ -20,7 +20,7 @@ I built it with Claude Code and my own skill, [web-peluquerIA](https://github.co
 - Galician headlines and Spanish body text, responsive from phones to desktop.
 
 ### Quality
-I didn't want a site that only looks good in one browser, so I tested it like a real project:
+These are the checks it passes:
 
 | Check | Result |
 |---|---|
@@ -63,7 +63,7 @@ La hice con Claude Code y mi propia skill, [web-peluquerIA](https://github.com/p
 - Titulares en gallego y textos en español, adaptada del móvil al ordenador.
 
 ### Calidad
-No quería una web que solo se viera bien en un navegador, así que la probé como un proyecto real:
+Estas son las comprobaciones que pasa:
 
 | Comprobación | Resultado |
 |---|---|
