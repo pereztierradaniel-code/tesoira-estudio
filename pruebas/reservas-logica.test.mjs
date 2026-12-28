@@ -122,7 +122,7 @@ test('fechas imposibles se rechazan en vez de cambiar de día', () => {
 test('mensaje y enlace de WhatsApp con todos los datos y bien codificado', () => {
   const reserva = {
     servicios: [{ nombre: 'Corte & degradado', precio: 15, duracion: 30 }, { nombre: 'Barba', precio: 8.5, duracion: 15 }],
-    profesional: 'Yahya',
+    profesional: 'Brais',
     fecha: '2026-11-10',
     hora: '10:30',
     nombre: 'Ana <b>López</b>',
