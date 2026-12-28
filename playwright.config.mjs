@@ -12,7 +12,7 @@ export default defineConfig({
     locale: 'es-ES',
   },
   webServer: {
-    command: 'python -m http.server 5511 --bind 127.0.0.1 --directory sitio',
+    command: 'node herramientas/servir.mjs',
     url: 'http://127.0.0.1:5511/index.html',
     reuseExistingServer: true,
   },

@@ -10,7 +10,7 @@
 
 Demo website for **Tesoira**, a fictional hair salon and barber shop in Pontevedra (Galicia). The business, prices, reviews and contact details are made up so I could test the whole process of building a real website for a local business.
 
-I built it with Claude Code and my own skill, [web-peluquerIA](https://github.com/pereztierradaniel-code), which guides the AI step by step: business brief, style, sections, booking, legal pages and checks.
+I built it with Claude Code and my own skill, [web-peluquerIA](https://github.com/pereztierradaniel-code/web-peluqueria-skill), which guides the AI step by step: business brief, style, sections, booking, legal pages and checks.
 
 ### What it does
 - **Neon sign that knows the opening hours.** It lights up when the salon is open and switches to "closed" outside working hours and on public holidays (worked out by rule, so they don't expire).
@@ -25,7 +25,7 @@ I didn't want a site that only looks good in one browser, so I tested it like a 
 | Check | Result |
 |---|---|
 | Logic tests (`npm test`) | 38 / 38 |
-| Browser tests with Playwright: iPhone, Android, Safari, Chrome and Firefox at 4 different times of day | 40 / 40 |
+| Browser tests with Playwright: bookings on iPhone, Android, Safari, Chrome and Firefox at 4 different times of day, plus the mouse pointer | 23 passed, 2 skipped on phones (no mouse) |
 | HTML validation | 0 errors |
 | Broken links | 0 of 38 |
 | Content Security Policy | 0 blocked resources |
@@ -53,7 +53,7 @@ Placeholder photos from Wikimedia Commons under CC BY 2.0, CC BY-SA 4.0 and publ
 
 Web de demostración de **Tesoira**, una peluquería y barbería ficticia de Pontevedra. El negocio, los precios, las reseñas y los datos de contacto son inventados para probar todo el proceso de crear una web real para un negocio local.
 
-La hice con Claude Code y mi propia skill, [web-peluquerIA](https://github.com/pereztierradaniel-code), que guía a la IA paso a paso: ficha del negocio, estilo, secciones, reservas, textos legales y comprobaciones.
+La hice con Claude Code y mi propia skill, [web-peluquerIA](https://github.com/pereztierradaniel-code/web-peluqueria-skill), que guía a la IA paso a paso: ficha del negocio, estilo, secciones, reservas, textos legales y comprobaciones.
 
 ### Qué hace
 - **Neón que sabe el horario.** Se enciende cuando la peluquería está abierta y cambia a «cerrado» fuera de horario y en festivos (calculados por regla, así que no caducan).
@@ -68,7 +68,7 @@ No quería una web que solo se viera bien en un navegador, así que la probé co
 | Comprobación | Resultado |
 |---|---|
 | Pruebas de lógica (`npm test`) | 38 / 38 |
-| Pruebas en navegadores con Playwright: iPhone, Android, Safari, Chrome y Firefox a 4 horas distintas | 40 / 40 |
+| Pruebas en navegadores con Playwright: reservas en iPhone, Android, Safari, Chrome y Firefox a 4 horas distintas, y el puntero del ratón | 23 superadas y 2 omitidas en móvil (sin ratón) |
 | Validación del HTML | 0 errores |
 | Enlaces rotos | 0 de 38 |
 | Política de seguridad de contenidos (CSP) | 0 recursos bloqueados |

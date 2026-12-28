@@ -50,7 +50,9 @@
 .cursor[data-tipo="reservar"]::before { width: 112px; height: 44px; left: -56px; top: -22px; border-radius: var(--radio); }
 .cursor__texto { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; font: 700 .8125rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--sobre-laton); }
 @media (hover: hover) and (pointer: fine) {
-  .con-cursor, .con-cursor a, .con-cursor button { cursor: none; }
+  /* Con un diálogo modal abierto el cursor propio queda debajo: se usa el puntero normal. */
+  .con-cursor:not(:has(dialog[open])), .con-cursor:not(:has(dialog[open])) :is(a, button) { cursor: none; }
+  .con-cursor:has(dialog[open]) .cursor { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

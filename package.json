@@ -6,7 +6,7 @@
   "scripts": {
     "test": "node --test \"pruebas/*.test.mjs\"",
     "test:e2e": "playwright test",
-    "serve": "python -m http.server 5511 --bind 127.0.0.1 --directory sitio"
+    "serve": "node herramientas/servir.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.64.1"
